@@ -1,0 +1,28 @@
+﻿@import "tailwindcss";
+
+@theme {
+  --color-primary: #000000;
+  --color-secondary: #ffffff;
+  --color-accent: #666666;
+  --color-bg: #f3f2ef; /* LinkedIn light background */
+  --color-card: #ffffff;
+  --color-border: #dce6e1;
+}
+
+body {
+  @apply bg-[#f3f2ef] text-[#191919] font-sans;
+}
+
+/* Custom scrollbar for grayscale style */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-[#f3f2ef];
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-[#c0c0c0] rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-[#a0a0a0];
+}
